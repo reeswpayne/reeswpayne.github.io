@@ -405,11 +405,137 @@
           </span>
       </div>
 
-      <img src="images/lorebible_1.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/lorebible_2.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/lorebible_3.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/lorebible_4.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/lorebible_5.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/lorebible_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_4.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_5.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              One of my responsibilities on the narrative team was producing the
+              storyboards for all in-game cutscenes. This involved taking the
+              cutscene scripts that were written by other team members and
+              translating them into discrete shots and animations. One limitation
+              I had to contend with was that all the cutscenes would be animated
+              using our own motion capture performances, which limited the amount
+              of motions that could be performed during a cutscene. I paid careful
+              attention to the pacing of dialogue, music, and sound effects, adding
+              notes underneath each shot to make audio implementation easier. These
+              storyboards would be used by animators to assemble motion capture data
+              into completed in-engine cutscenes.
+          </span>
+      </div>
+
+      <img src="images/storyboard_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/storyboard_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/storyboard_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <h2 style="margin-top:80px">SOUND DESIGN</h2>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              As the head of audio implementation for Manga Hero, a large
+              part of my work revolved around collaboration with audio
+              contractors. Our audio team consisted of three students
+              from the Berklee College of Music who were brought on
+              to compose original music and sound effects for the game.
+              To streamline this collaboration, I asked the other members
+              of the dev team to draft lists of all the sound effects they
+              thought they would need for the features they were developing,
+              including animation references where necessary. These resources
+              were compiled into a Google Drive folder so the audio team could
+              view them all in one place and upload their own files as needed.
+          </span>
+      </div>
+
+      <img src="images/audio_drive_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/audio_drive_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              To facilitate clear communication, I held weekly meetings with
+              the audio team members to discuss progress and provide feedback
+              on deliverables. Other members of the TenByTen dev team were
+              also included in meetings as necessary so they could review
+              the SFX for the specific features they were working on
+              without needing to worry about the overall sound
+              implementation. I personally reviewed each SFX and music
+              track that was submitted to assess quality and tone,
+              working with audio designers over several draft revisions.
+              I also showed off my in-game audio implementation so the
+              audio team could provide guidance and suggestions for how
+              to use their audio more effectively.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              As the Sound Director, I took ownership of implementing all
+              music and sound effects in-engine. During the early stages of
+              development, devs implemented their own test sounds using Unreal's
+              built-in audio engine for playtesting purposes. After researching
+              audio middleware options for Unreal, I decided to migrate our
+              audio implementation to using Wwise. I chose Wwise as it has
+              strong integration with Unreal and makes it easier to create
+              dynamic sound systems compared to Unreal's default audio engine.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Using Wwise, I implemented multiple forms of dynamic audio
+              into Manga Hero to deliver an immersive soundscape. I commissioned
+              the Berklee music composer to produce intro and outro stingers for
+              each combat track, which I tied to enemy spawn and death events for
+              seamless transitions during gameplay. For the main exploration track,
+              the composer created multiple instrumental layers that could be
+              seamlessly enabled or disabled for different intensity levels.
+              I added collision triggers in each level near locations where
+              enemies could spawn to unmute the additional layers in Wwise,
+              increasing intensity to alert the player that combat is
+              imminent. I also modified the ambient soundscapes for each level to
+              fall under a single audio container and be controllable using Wwise
+              states, allowing for clean changes in ambience when moving from
+              one level to another.
+          </span>
+      </div>
+
+      <img src="images/wwise_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/wwise_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              SFX for player and enemy attacks were implemented mainly using
+              Unreal's AnimNotify system to call Wwise events. This made it
+              easy to time sound effects with specific animation frames, which
+              combined with Wwise's random containers allowed for a clean and
+              dynamic sound profile. Additionally, since the other devs already
+              had experience using AnimNotifies for other gameplay features, I
+              was able to train them on using the Wwise triggers for more efficient
+              sound implementation. For the player's footsteps, I added several
+              variants for different surfaces and applied physical materials
+              to level objects to dynamically switch between footstep types.
+          </span>
+      </div>
+
+      <img src="images/wwise_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/wwise_4.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Using Wwise also made implementing volume settings into the game
+              very straightforward, as sounds could be categorized under different
+              audio mixers, allowing for music and SFX properties to be controlled
+              separately. I designed UI sliders for master volume, music volume,
+              and SFX volume, and tied their values to the volume properties for
+              each mixer in Wwise. This also required me to finish fully converting
+              all in-game sound effects from Unreal audio to Wwise so they could
+              interact properly with the volume settings.
+          </span>
+      </div>
+
+      <img src="images/wwise_5.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
 
       <div style="height: 100%; position:relative;">
           <div style="height: 10%;" position:absolute; bottom:0px>
