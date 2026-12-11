@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html>
+  <style>
+    @font-face {
+      font-family:"8bitoperator JVE Regular";
+      src:url("8bitoperator_jve.eot?") format("eot"),
+      url("8bitoperator_jve.woff") format("woff"),
+      url("8bitoperator_jve.ttf") format("truetype"),
+      url("8bitoperator_jve.svg#8bitoperator-JVE") 
+      format("svg");
+      font-weight:normal;
+      font-style:normal;
+    }
+
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #333;
+    }
+
+    li {
+      float: left;
+    }
+
+    li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 16px 30px;
+      text-decoration: none;
+      font-family: "Arial";
+      font-size: 16px;
+    }
+
+    li a:hover {
+      background-color: #111;
+    }
+
+    a {
+      display: block;
+      color: whitesmoke;
+      text-align: center;
+      padding: 16px 30px;
+      text-decoration: none;
+      font-family: "Arial";
+      font-size: 16px;
+    }
+
+    p {
+      font-family: "Arial";
+      font-size: 18px;
+      color: whitesmoke;
+    }
+    h1 {
+      font-family: "Arial";
+      font-size: 30px;
+      color: whitesmoke;
+    }
+    h2 {
+      font-family: "Arial";
+      font-size: 20px;
+      color: whitesmoke;
+    }
+    h3 {
+      font-family: "Arial";
+      font-size: 40px;
+      color: whitesmoke;
+    }
+    body {
+      background-color: #333;
+      margin: 20px;
+    }
+    .page-container {
+      max-width: 800px;
+      margin: 0 20px;
+      padding: 20px;
+    }
+    span {
+      font-family: "Arial";
+      font-size: 14px;
+      color: whitesmoke;
+      line-height: 1.7;
+    }
+
+    .container {
+        display: flex;
+        align-items: flex-start; 
+        gap: 140px;        
+    }
+</style>
+<style type="text/css">#title,#glyphs p{font-family:"Arial"}</style>
+<script src="https://kit.fontawesome.com/e6e77ac0e5.js" crossorigin="anonymous"></script>
+  <head>
+    <title>Rees Payne</title>
+  </head>
+  <body>
+      <div style="display:inline-block; margin-bottom:10px">
+          <ul>
+              <li style="margin-right:100px; margin-left:30px"><h1>REES PAYNE</h1></li>
+              <li style="margin-top:12px"><a href="index.html#about-section">About</a></li>
+              <li style="margin-top:12px"><a href="index.html#projects-section">Projects</a></li>
+              <li style="margin-top:12px"><a href="index.html#resume-section">Resume</a></li>
+              <li style="margin-top:12px"><a href="index.html#contact-section">Contact</a></li>
+          </ul>
+      </div>
+      <p style="margin-bottom:50px">Game Designer / Gameplay Programmer / Software Engineer</p>
+
+      <h2 style="margin-bottom:30px; margin-left:30px">MANGA HERO</h2>
+      <img src="images/mangahero_title.png" style="height:320px; width:640px;" />
+      <p style="margin-bottom:5px">Level Designer / Narrative Designer / Sound Designer</p>
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Manga Hero is a 3D action/hack-and-slash game developed by independent studio TenByTen Games using Unreal Engine 5.
+              The game focuses on fast-paced combat and exploration with distinctive shaders and visual effects that evoke the
+              iconic style of Japanese manga and anime. Manga Hero will be releasing in Early Access in Q4 2026,
+              featuring the first chapter of the game, "Attack of the Pirates". More chapters are planned to release
+              in the future.
+          </span>
+      </div>
+
+      <div style="margin-top:-80px; margin-bottom:60px">
+          <a class="fa-brands fa-steam" style="font-size: 24px; width: 200px; height: 20px; background-color: #00000050; text-align: left;" href="https://store.steampowered.com/app/4146550/Manga_Hero/">
+              <span style="display: inline-block; font-size:16px; margin-left:20px">
+                  Wishlist on Steam
+              </span>
+          </a>
+      </div>
+
+      <img src="images/manga_overview_1.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/manga_overview_2.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/manga_overview_3.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <h2 style="margin-top:80px">LEVEL DESIGN</h2>
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The setting for Manga Hero Chapter 1 is the Black Moon, a magical pirate ship housing
+              unnaturaly vast facilities and strange catacombs. This location features 12 distinct
+              themed levels divided evenly between the three decks of the ship. As part of the
+              three-person Level Design team, I oversaw the development of these level environments
+              from initial concept through grayboxing, set dressing, and mechanics implementation.
+              I collaborated with gameplay and systems programmers to implement platforming challenges,
+              combat arenas, and story sequences while accounting for the player character's physics
+              and moveset. I also observed and recorded feedback from players during playtesting
+              sessions to improve level design flow and adjust the difficulty of platforming
+              and combat sections.
+          </span>
+      </div>
+
+      <p style="margin-bottom:50px">Level Design Example: Cargo Room</p>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The cargo room was the first level design I completed for Manga Hero,
+              and serves as an introduction to platforming mechanics and more varied
+              combat encounters for players. Before implementing anything in-engine,
+              the Level Design team started by fully planning out the level progression
+              and theming, so we could have a clear idea of the story elements and
+              difficulty progression throughout the game. Next, we created hand-drawn
+              sketches of each level's layout, including indicators for points of interest
+              such as combat arenas and hidden rooms. Each level also had an art guide
+              created for it that described the level's aesthetic and types of assets
+              that should be used. These concept materials were posted on the
+              TenByTen Notion page so members could review eaach other's designs
+              and provide feedback.
+          </span>
+      </div>
+
+      <img src="images/cargoroom_0.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Once the concept for the cargo room was approved, I could now start
+              building the level in-engine. For each level, I first create a simple
+              blockout using default geometry objects. This allows me to rapidly test
+              the level design and platforming layouts for functionality before
+              going through the lengthy process of placing assets. The blockout also
+              serves as a useful guideline for where to place assets during the
+              set dressing phase.
+          </span>
+      </div>
+
+      <img src="images/cargoroom_2.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/cargoroom_3.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The 3D assets used for set dressing were selected primarily from a handful of
+              pre-purchased asset packs chosen to maximize reusability, such as general
+              pirate ship assets. While designing the visual style of the cargo room,
+              I took care to break up the wall and floor patterns whenever possible to
+              create a more visually distinct environment without interfering with gameplay.
+              The modular shipping container model made for a versatile asset as it could
+              be reused for platforms, walls, and tunnels to guide the player while capturing
+              the feeling of moving through a labyrinthine cargo hold.
+          </span>
+      </div>
+
+      <img src="images/cargo_setdress_1.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/cargo_setdress_2.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/cargo_setdress_3.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              When designing interactable objects for use in levels, we focused on mechanics
+              that could be reused across a variety of level themes to make more efficient
+              use of development time. I created a destructible object Blueprint class that
+              was originally intended to be used for wooden crates in the cargo room, but I
+              later modified it to support any type of destructible mesh for reusability.
+          </span>
+      </div>
+
+      <img src="images/crate_1.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The destructible object Blueprint went through several more iterations as I
+              uncovered bugs in the initial design. One issue I encountered was that after
+              a crate broke apart, the fractured pieces of the mesh still had collision,
+              which caused them to push the player around erratically. After experimenting
+              with various collision presets, I determined that the destruction event would
+              need to update the destructible object's collision to ignore pawn and camera
+              objects while still interacting with the environment. To achieve this, I
+              created a modified collision preset and dynamically set the collision
+              when the desctruction event was called in the Blueprint script.
+          </span>
+      </div>
+
+      <img src="images/crate_2.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              I encountered another issue while testing the destructible crate's compatibility
+              with a conveyor belt object created by another level designer. The conveyor belt
+              script was designed to track each object that made contact with the belt and apply
+              a constant offset to those objects' positions based on the direction the belt was
+              facing. I planned to make use of this to have moving crates in the cargo room,
+              making the level feel alive and creating unique obstacles and platforming
+              challenges. However, I found that the conveyor belt failed to move the crates
+              around, despite working perfectly with other types of objects. To investigate
+              the source of the issue, I highlighted one of the crates while simulating the
+              level to observe any changes in its parameters. I noticed that the crate's
+              position was properly increasing over time, but only for the object root and
+              not the actual geometry mesh. For geometry collection objects in UE5, the
+              position value of the object is separate from the visual location of the
+              on-screen mesh, meaning the conveyor belt implementation would not work
+              with them. To fix this mismatch without breaking the working conveyor
+              belt implementation, I created a new "FakeDestructible" class to build
+              off of the existing Destructible class. The FakeDestructible uses a
+              static mesh instead of a destructible mesh as the base, but otherwise
+              has the same parameters as a Destructible. When the player attacks a
+              FakeDestructible object, the FakeDestructible spawns a base Destructible
+              object with matching parameters on its exact position, and then deletes
+              itself. This allows it to function indistinguishably from the regular
+              Destructuble object from the player's perspective, while leveraging
+              the more flexible properties of the static mesh class to achieve more
+              stable behavior. Making use of FakeDestructible fixed the compatibility
+              issue with the conveyor belt and gave me a stronger base to work off of
+              when adding future updates to the destructible object class.
+          </span>
+      </div>
+
+      <img src="images/fakecrate_1.png" style="height:200px; width:400px; margin-right:40px" />
+      <img src="images/fakecrate_2.png" style="height:200px; width:400px; margin-right:40px" />
+      <div style="margin-bottom:10px; margin-top:30px">
+          <video style="height:420px; width:840px;" controls> <source src="images/fakecrate_video.mp4" type="video/mp4"> Your browser does not support the video tag.</video>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              TenByTen Games frequently attended indie game playtesting events throughout
+              all stages of Manga Hero's development to identify bugs and flawed mechanics
+              early on before they calcified as part of the overall design. By observing
+              players of varying skill levels and backgrounds as they played through
+              the cargo room, I was able to identify pain points in my design and gradually
+              iterate upon it with each new demo build. My main focus when playtesting
+              the cargo room was on finetuning the platforming sections. Since Manga Hero's
+              primary focus is on action combat, I had to account for the fact that players
+              might not be experienced with platformer games while still ensuring the
+              platforming sections felt meaningful and engaging. One area of the map that
+              went through a number of revisions was the very first room, which introduces
+              the conveyor belt mechanic. This room was originally more complex, featuring
+              a series of belts that had to be jumped between and timing jumps off of
+              moving crates. This proved to be too difficult for most players, especially
+              considering that the cargo room is the first area with major platforming
+              challenges like these. Additionally, many players became confused on how
+              to proceed due to the conveyor belt model being too thin and placed below
+              the player's line of sight, making it difficult for players to see the
+              platform. Simplifying the level design was a difficult desicion for me
+              to make, as I wanted to take full advantage of the cargo room setting to
+              craft unique platforming challenges that would not fit elsewhere in the game.
+              Ultimately, I went through with simplifying the platforming as I agreed that
+              its complexity did not fit with our overall vision for the game. I also
+              improved the visibility of the conveyor belt platforms by increasing their
+              thickness and adding pillars along the sides so they could be easily
+              noticed from a distance.
+          </span>
+      </div>
+
+      <img src="images/level_playtest_1.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Reducing confusing over how to proceed in a level was a major focus throughout
+              all of my playtesting sessions. Successful level design should naturally guide
+              the player toward the next objective without them even noticing it. To achieve
+              this, I took note of any locations where players tended to get lost or turned
+              around during playtesting. An area that I felt failed to successfully guide
+              the player was the second platforming room, in which players must jump across
+              a series of hanging crates to reach a higher level of the room. During my own
+              playtesting, I noticed that once on the highest level, it was possible to jump
+              onto the roof of the previous combat room by going in the opposite direction
+              of the next area's entrance. Although this aspect of the design was
+              unintentional, I thought it would be a fun secret to include for observant
+              players and decided to add a health pickup on top of the roof, to reward
+              players who figured out how to reach it. In practice, players were drawn
+              to the health pickup much more than I expected, and ended up spending
+              a bunch of time trying to get on top of the roof without even noticing
+              the intended path forward. I decided to move the health pickup to a
+              different location and added an extra storage crate to block access
+              to the roof, as I felt the previous design was misleading players too
+              heavily. I also concluded that making a health pickup so difficult to
+              access did not make sense in an early level where players are likely
+              still getting accustomed to the combat mechanics.
+          </span>
+      </div>
+
+      <img src="images/level_playtest_2.png" style="height:200px; width:400px; margin-right:40px" />
+
+      <p style="margin-bottom:50px; margin-top:50px">Cargo Room Level Demo</p>
+
+      <div style="margin-bottom:10px; margin-top:30px">
+          <iframe width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/NGac_m-7BzI"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+          </iframe>
+      </div>
+
+      <h2 style="margin-top:80px">NARRATIVE DESIGN</h2>
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Manga Hero's narrative team consisted of the same three members as the level design team.
+              Since the manga-style aesthetic was already designed for the game, we knew
+              early on that we wanted to reference a variety of popular manga genres
+              so the game could serve as a true love letter to manga. We decided to go
+              with a primarily comedic tone for the story as it felt like the best fit
+              for the absurdity of mashing multiple clashing genres and characters together.
+              However, we still wanted to have an undercurrent of sincerity and meaningful
+              themes so it didn't feel like the story was just poking fun at manga. Since
+              we were making an action game, we also had to make space for exciting
+              setpieces and combat sequences, which limited the number of genres that
+              could be easily included. To figure out how to capture the exact tone
+              we were aiming for, we analyzed several movies, such as Scott Pilgrim
+              vs. The World and Shaun of the Dead, which would serve as touchstones
+              for the overall narrative design.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              We started by drafting a basic outline of the main plot, setting, and
+              characters. The original plan was to have the main conflict revolve around
+              the real world and manga world merging together, with the setting being
+              an island city that the player could freely explore between missions.
+              This ended up presenting several problems, as building a massive hub
+              area would take considerable development resources and make it harder
+              to justify adding new areas in future chapters. We needed the world
+              map to be more vague and flexible so we could freely add new chapters
+              based on demand. This required us to shift to a more episodic
+              narrative rather than having a defined villain and endpoint.
+              Moving away from the more grounded setting to an entirely
+              fantastical world also necessitated cutting a number of
+              NPCs who were conceptualized as recurring island citizens.
+              Although this was a major shift in direction, it was good to get
+              these details ironed out in the concept phase and avoid
+              bloating the story with too many side characters.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              After finalizing the main setting and narrative flow, we started
+              assembling a complete lore bible for Manga Hero. This included
+              detailed character bios and location descriptions, as well as
+              lists of all dialogue sequences and cutscenes that needed to be
+              written for the first chapter. We evenly divided the task of writing each
+              of the cutscenes, dialogues, and interactable objects between the three
+              members of the narrative team. Dialogues primarily consisted of short one-
+              or two-line interactions with NPCs to provide humor and additional
+              background to the world. We also included several phone calls
+              with the main character Hiro's companions, offering more lengthy
+              conversations that expanded on the backgrounds of the characters and
+              world without needing to create unique models for each character.
+              For interactables, we included both inventory items and gifts
+              with short descriptions, as well as lore documents the player
+              could find and read during a level. The readables included multiple
+              types of document formats which required the document UI to be
+              updated to accomodate various formatting types, as well as
+              scrolling text.
+          </span>
+      </div>
+
+      <img src="images/lorebible_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_4.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/lorebible_5.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              One of my responsibilities on the narrative team was producing the
+              storyboards for all in-game cutscenes. This involved taking the
+              cutscene scripts that were written by other team members and
+              translating them into discrete shots and animations. One limitation
+              I had to contend with was that all the cutscenes would be animated
+              using our own motion capture performances, which limited the amount
+              of motions that could be performed during a cutscene. I paid careful
+              attention to the pacing of dialogue, music, and sound effects, adding
+              notes underneath each shot to make audio implementation easier. These
+              storyboards would be used by animators to assemble motion capture data
+              into completed in-engine cutscenes.
+          </span>
+      </div>
+
+      <img src="images/storyboard_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/storyboard_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/storyboard_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <h2 style="margin-top:80px">SOUND DESIGN</h2>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              As the head of audio implementation for Manga Hero, a large
+              part of my work revolved around collaboration with audio
+              contractors. Our audio team consisted of three students
+              from the Berklee College of Music who were brought on
+              to compose original music and sound effects for the game.
+              To streamline this collaboration, I asked the other members
+              of the dev team to draft lists of all the sound effects they
+              thought they would need for the features they were developing,
+              including animation references where necessary. These resources
+              were compiled into a Google Drive folder so the audio team could
+              view them all in one place and upload their own files as needed.
+          </span>
+      </div>
+
+      <img src="images/audio_drive_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/audio_drive_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              To facilitate clear communication, I held weekly meetings with
+              the audio team members to discuss progress and provide feedback
+              on deliverables. Other members of the TenByTen dev team were
+              also included in meetings as necessary so they could review
+              the SFX for the specific features they were working on
+              without needing to worry about the overall sound
+              implementation. I personally reviewed each SFX and music
+              track that was submitted to assess quality and tone,
+              working with audio designers over several draft revisions.
+              I also showed off my in-game audio implementation so the
+              audio team could provide guidance and suggestions for how
+              to use their audio more effectively.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              As the Sound Director, I took ownership of implementing all
+              music and sound effects in-engine. During the early stages of
+              development, devs implemented their own test sounds using Unreal's
+              built-in audio engine for playtesting purposes. After researching
+              audio middleware options for Unreal, I decided to migrate our
+              audio implementation to using Wwise. I chose Wwise as it has
+              strong integration with Unreal and makes it easier to create
+              dynamic sound systems compared to Unreal's default audio engine.
+          </span>
+      </div>
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Using Wwise, I implemented multiple forms of dynamic audio
+              into Manga Hero to deliver an immersive soundscape. I commissioned
+              the Berklee music composer to produce intro and outro stingers for
+              each combat track, which I tied to enemy spawn and death events for
+              seamless transitions during gameplay. For the main exploration track,
+              the composer created multiple instrumental layers that could be
+              seamlessly enabled or disabled for different intensity levels.
+              I added collision triggers in each level near locations where
+              enemies could spawn to unmute the additional layers in Wwise,
+              increasing intensity to alert the player that combat is
+              imminent. I also modified the ambient soundscapes for each level to
+              fall under a single audio container and be controllable using Wwise
+              states, allowing for clean changes in ambience when moving from
+              one level to another.
+          </span>
+      </div>
+
+      <img src="images/wwise_1.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/wwise_2.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              SFX for player and enemy attacks were implemented mainly using
+              Unreal's AnimNotify system to call Wwise events. This made it
+              easy to time sound effects with specific animation frames, which
+              combined with Wwise's random containers allowed for a clean and
+              dynamic sound profile. Additionally, since the other devs already
+              had experience using AnimNotifies for other gameplay features, I
+              was able to train them on using the Wwise triggers for more efficient
+              sound implementation. For the player's footsteps, I added several
+              variants for different surfaces and applied physical materials
+              to level objects to dynamically switch between footstep types.
+          </span>
+      </div>
+
+      <img src="images/wwise_3.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+      <img src="images/wwise_4.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="margin-bottom:10px">
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Using Wwise also made implementing volume settings into the game
+              very straightforward, as sounds could be categorized under different
+              audio mixers, allowing for music and SFX properties to be controlled
+              separately. I designed UI sliders for master volume, music volume,
+              and SFX volume, and tied their values to the volume properties for
+              each mixer in Wwise. This also required me to finish fully converting
+              all in-game sound effects from Unreal audio to Wwise so they could
+              interact properly with the volume settings.
+          </span>
+      </div>
+
+      <img src="images/wwise_5.png" style="height:200px; width:400px; margin-right:40px; margin-bottom:40px" />
+
+      <div style="height: 100%; position:relative;">
+          <div style="height: 10%;" position:absolute; bottom:0px>
+              <ul style="background-color: #333;">
+                  <li><a href="https://www.linkedin.com/in/reespayne/" class="fa-brands fa-linkedin"></a></li>
+                  <li><a href="https://github.com/reeswpayne/" class="fa-brands fa-github"></a></li>
+                  <li><a href="mailto:reeswpayne@gmail.com" class="fa-regular fa-envelope"></a></li>
+              </ul>
+          </div>
+
+      </div>
+
+  </body>
+</html>
