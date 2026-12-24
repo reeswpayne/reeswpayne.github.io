@@ -108,11 +108,11 @@
       <p style="margin-bottom:50px">Game Designer / Gameplay Programmer / Software Engineer</p>
 
       <h2 style="margin-bottom:30px; margin-left:30px">PICK 5</h2>
-      <img src="images/mangahero_title.png" style="height:320px; width:640px;" />
+      <img src="images/pick5_title.png" style="height:320px; width:640px;" />
       <p style="margin-bottom:5px">Game Designer / Gameplay Programmer</p>
       <div>
           <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
-              Pick 5 is an educational game for medical residents designed in collaboration
+              Built in Godot, Pick 5 is an educational game for medical residents designed in collaboration
               with Duke Health. Players practice differential diagnosis by working in teams
               to identify illnesses from a limited set of lab tests and patient info.
               Originally conceived as a tabletop game, our four-person team worked
@@ -123,61 +123,127 @@
 
       <div style="margin-top:-80px; margin-bottom:60px">
           <a class="fa-solid fa-gamepad" style="font-size: 26px; width: 300px; height: 80px; background-color: #00000050; text-align: left;" href="https://shadowck.github.io/Pick5-Web/" target="_blank" rel="noopener noreferrer">
-              <span style="display: inline-block; font-size:14px; margin-left:80px">
+              <span style="display: inline-block; font-size:13px; margin-left:80px">
                   Play Online
               </span>
-              <span style="display: inline-block; font-size:14px; margin-left:80px">
+              <span style="display: inline-block; font-size:13px; margin-left:80px">
                   (requires multiple devices)
               </span>
           </a>
       </div>
 
-      <img src="images/manga_overview_1.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/manga_overview_2.png" style="height:200px; width:400px; margin-right:40px" />
-      <img src="images/manga_overview_3.png" style="height:200px; width:400px; margin-right:40px" />
-
-      <h2 style="margin-top:50px; margin-bottom:10px;">My Contributions</h2>
-
-      <div style="margin-top: 50px; margin-bottom:50px">
-          <ul style="display: flex; gap: 15px; list-style: none; padding: 0;">
-              <a style="width: 200px; height: 80px; background-color: #00000050; text-align: left; border-radius: 10%;"
-                 href="/mangahero/level/">
-                  <h2>Level Design</h2>
-                  <div class="container">
-                      <span>Click to learn more ></span>
-                  </div>
-              </a>
-
-              <a style="width: 200px; height: 80px; background-color: #00000050; text-align: left; border-radius: 10%;"
-                 href="/mangahero/narrative/">
-                  <h2>Narrative Design</h2>
-                  <div class="container">
-                      <span>Click to learn more ></span>
-                  </div>
-              </a>
-
-              <a style="width: 200px; height: 80px; background-color: #00000050; text-align: left; border-radius: 10%;"
-                 href="/mangahero/sound/">
-                  <h2>Sound Design</h2>
-                  <div class="container">
-                      <span>Click to learn more ></span>
-                  </div>
-              </a>
-          </ul>
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              My primary role during development was implementing UI functionality
+              for the game rounds. As established by the original tabletop game,
+              Pick 5 is divided into three rounds, with each round providing a
+              limited amount of time for players to ask five questions about
+              a patient's medical information. Each set of questions follows
+              a specific category: first is patient history, then physical
+              exams, and finally lab tests. In between each round, players
+              must submit their currently suspected diagonsis as a method
+              to track their thought process and resolve ties.
+          </span>
       </div>
 
-      <p style="margin-bottom:50px; margin-top:50px">Cargo Room Level Demo</p>
-
-      <div style="margin-bottom:10px; margin-top:30px">
-          <iframe width="560"
-                  height="315"
-                  src="https://www.youtube.com/embed/NGac_m-7BzI"
-                  title="YouTube video player"
-                  frameborder="0"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowfullscreen>
-          </iframe>
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Our team's artist designed the in-game UI with a mix of function
+              and flavor to improve immersion and help set the game apart from
+              its physical counterpart. The main screen has the appearance of a
+              lab, with a small doctor character acting as the player's avatar
+              that moves to different areas representing each round of gameplay.
+              At the top of the screen are tabs resembling a file cabinet or
+              binder, which can be clicked for easy access to the questions
+              for each round.
+          </span>
       </div>
+
+      <img src="images/menu_1.png" style="height:320px; width:640px;" />
+
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The first implementation challenge I had to contend with was the
+              format for picking questions and receiving answers. In the paper
+              version of Pick 5, players have to freedom to write down any question
+              matching the topic on index cards and receive personalized responses
+              from the game master. However, one of the requirements for the digital
+              version was to streamline the game with pre-generated cases that could
+              be run without a game master's oversight. Our client had previously
+              attempted to create a digital version of Pick 5 using online forms,
+              but found having a long selection list of questions to be cumbersome.
+              To address this issue, I added a searchbar feature to each of the
+              question screens which would allow players to filter for only topics
+              matching the query text, removing the requirement of having to scroll
+              through a giant list.
+          </span>
+      </div>
+
+      <img src="images/search_1.png" style="height:320px; width:640px;" />
+      <img src="images/search_2.png" style="height:320px; width:640px;" />
+
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              The next UI challenge I had to confront was how to guide players through
+              each round of the game. The UI graphics were designed to display the tabs
+              for each round at all times, but later rounds would remain disabled until
+              the previous round's time had elapsed. The diagnosis screen would be available
+              at all times as it is used in every round, but the input fields would be disabled
+              until they became relevant. Previous rounds' tabs would also have to remain unlocked
+              so players could review prior information. During playtesting, players found this
+              UI layout to be unintuitive, as it was hard to tell which tab they should be focusing
+              on at any given time, and the indicator for a new tab being unlocked was too subtle.
+              To rectify this, I added dynamic indicators on each tab to clearly indicate where the
+              players' attention should be focused during each round. I also implemented an automatic
+              tab switch at the start of each new round, so players could immediately see their
+              new objective instead of having to search for it, while still providing the ability
+              to reference information from past rounds.
+          </span>
+      </div>
+
+      <img src="images/ui_1.png" style="height:320px; width:640px;" />
+      <img src="images/ui_2.png" style="height:320px; width:640px;" />
+
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              Another UI feature I implemented was multiplayer synchronization. The Pick 5
+              game was designed to follow a similar player setup to the paper version, with
+              a game master hosting the lobby and selecting the case and teams of players
+              joining from their own devices. Under this model, the game master's device
+              would act as the server and the players' devices as clients. Since each
+              round of Pick 5 follows a strict time limit, it was paramount that the
+              clients and server stay in sync throughout the game. One of our team
+              members set up the server architecture using Godot's WebSocket implementation,
+              exposing signals for server events that could be received by the UI. I programmed
+              the timer object that controls UI changes for each round to start upon
+              receiving a notification from the server, ensuring that timers could be
+              synchronized during gameplay. I also added a function to allow the game
+              master to end a round early if all players were finished, sending a signal from
+              the server to advance all client timers synchronously.
+          </span>
+      </div>
+
+      <img src="images/timer_1.png" style="height:320px; width:640px;" />
+
+      <div>
+          <span style="margin-top: 40px; display: inline-block; height: 200px; width: 900px;">
+              As part of Pick 5's development, we ran two major playtests with actual
+              medical residents and instructors. We developed entrance and exit surveys
+              to gather demographic data and feedback on the game, as well as consent
+              forms so participants could opt out of being photographed during the
+              session. As part of the surveys, we designed a differential diagnosis
+              quiz to test if participants' skills actually improved after playing
+              the game. Following each playtest, I conducted an analysis of the
+              survey data, using linear regression testing to assess how
+              demographic factors might affect engagement and learning outcomes.
+              This helped to ensure Pick 5 was achieving its purpose as an educational
+              tool while weeding out any unconscious biases that may have been
+              introduced during development.
+          </span>
+      </div>
+      <img src="images/form_2.png" style="height:320px; width:640px;" />
+      <img src="images/form_3.png" style="height:320px; width:640px;" />
+      <img src="images/form_1.png" style="height:320px; width:640px;" />
 
       <div style="height: 100%; position:relative;">
           <div style="height: 10%;" position:absolute; bottom:0px>
